@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 370" width="1280" height="370" role="img" aria-labelledby="title">
+<title id="title">Vərəq — An offline PDF reader for Android</title>
+<defs>
+ <linearGradient id="night" x2="1" y2=".4"><stop stop-color="#102f2b"/><stop offset="1" stop-color="#21574b"/></linearGradient>
+ <linearGradient id="day" x2="0" y2="1"><stop stop-color="#ffe8ac"/><stop offset="1" stop-color="#eda448"/></linearGradient>
+ <path id="spark" d="M0 -10 Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10" fill="#ffe8ac"/>
+</defs>
+<rect width="1280" height="370" rx="26" fill="url(#night)"/>
+<g transform="translate(52 45) scale(1.6)">
+    <path fill="#F6B95F" d="M45,40 A9,9 0,1 1,63 40 A9,9 0,1 1,45 40"/>
+    <path fill="#FFE4A0" d="M45,40 A9,9 0,0 1,63 40 Q54,34 45,40"/>
+    <path fill="#FFF5DC" d="M32,38 C45,41 51,49 52.6,61 L53,69 C49,61 43,56 34,53 Z"/>
+    <path fill="#FFF5DC" d="M76,38 C63,41 57,49 55.4,61 L55,69 C59,61 65,56 74,53 Z"/>
+    <path fill="#EBC68D" d="M32,38 Q47,51 53,69 C49,61 43,56 34,53 Z"/>
+    <path fill="#EBC68D" d="M76,38 Q61,51 55,69 C59,61 65,56 74,53 Z"/>
+    <path fill="#FFF5DC" d="M26,54 C37,56 48,62 54,74 C60,62 71,56 82,54 L79,64 Q65,66 54,79 Q43,66 29,64 Z"/>
+</g>
+<text x="218" y="162" fill="#fff5dc" font-family="DejaVu Serif,serif" font-size="104" letter-spacing="-4">Vərəq</text>
+<text x="100" y="258" fill="#f5e7c9" font-family="DejaVu Sans,sans-serif" font-size="31">An offline PDF reader for Android</text>
+<g transform="translate(948 168)">
+<g stroke="#ebcb86" fill="none" opacity=".3"><circle r="120"/><circle r="141"/><circle r="163"/></g>
+<circle r="93" fill="url(#day)"/>
+<use href="#spark" x="-203" y="-56"/><use href="#spark" x="180" y="-108"/><use href="#spark" x="228" y="-22"/>
+<path fill="#c58749" d="M-275 65 Q-122 53 0 134 Q125 54 274 65 L245 130 Q144 109 0 177 Q-136 112 -242 130Z"/>
+<path fill="#e8c28d" d="M-263 58 Q-108 39 0 130 Q104 40 263 58 L233 119 Q118 97 0 169 Q-138 99 -232 119Z"/>
+<path fill="#fff5dc" d="M-241 37 Q-88 40 0 127 Q89 37 242 37 L222 102 Q110 91 0 159 Q-99 93 -222 102Z"/>
+<path fill="#f4d599" d="M0 127 Q96 41 242 37 L222 102 Q106 92 0 159Z"/>
+<path fill="#fff6dd" d="M2 126 Q75 28 179 4 L202 62 Q98 64 2 126Z" stroke="#163e36" stroke-width="4"/>
+<path fill="#b65b39" d="M127 111 L150 107 L152 170 L138 158 L127 176Z"/>
+</g></svg>
